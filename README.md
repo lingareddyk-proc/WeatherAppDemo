@@ -1,6 +1,7 @@
 # WeatherAppDemo
 
-<img width="1440" height="3120" alt="Screenshot_20260621_234734" src="https://github.com/user-attachments/assets/ed80d2a2-2ccd-432c-9fd1-abbdd9e9316d" />
+<img width="414" height="894" alt="Screenshot 2026-06-21 at 11 48 43 PM" src="https://github.com/user-attachments/assets/407f8578-f3b8-425b-8f1b-34c6fd137928" />
+
 
 
 A small Android weather app built with **Kotlin + Jetpack Compose (Material 3)**. It shows current conditions, a 7‑day forecast, and city search, backed by the free [Open‑Meteo](https://open-meteo.com/) API (no API key required).
