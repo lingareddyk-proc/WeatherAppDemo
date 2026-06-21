@@ -1,5 +1,8 @@
 # WeatherAppDemo
 
+<img width="1440" height="3120" alt="Screenshot_20260621_234734" src="https://github.com/user-attachments/assets/ed80d2a2-2ccd-432c-9fd1-abbdd9e9316d" />
+
+
 A small Android weather app built with **Kotlin + Jetpack Compose (Material 3)**. It shows current conditions, a 7‑day forecast, and city search, backed by the free [Open‑Meteo](https://open-meteo.com/) API (no API key required).
 
 > This is a deliberately simple demo app used to showcase Claude Code. It is intentionally naive — every screen fetches from the network on each load, with no local caching, database, or offline handling.
