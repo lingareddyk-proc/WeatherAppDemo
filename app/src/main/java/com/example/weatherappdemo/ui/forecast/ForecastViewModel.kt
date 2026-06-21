@@ -12,7 +12,7 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 
 sealed interface ForecastUiState {
-    data object Loading : ForecastUiState
+    object Loading : ForecastUiState
     data class Success(val location: GeoLocation, val daily: List<DailyForecast>) : ForecastUiState
     data class Error(val message: String) : ForecastUiState
 }
